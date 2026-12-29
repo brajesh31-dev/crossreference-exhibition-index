@@ -1,0 +1,5 @@
+# Interaction accessibility
+
+Native checkboxes are contained in named fieldsets, mode in a labeled select; visible contextual count is included alongside each label. Apply, Undo and Reset are native buttons with status feedback; Undo disables when no saved applied state. Result buttons expose selected state via aria-pressed. The selected heading is focusable for a result or related selection; text lists communicate shared label scores, and a normal hyperlink opens the matching gallery anchor. Independent selection remains accessible even if no result matches. Empty result explicitly announced in visible text.
+
+Original artwork includes descriptive alternate text; result thumbnails are decorative within titled buttons. Native keyboard and pointer/touch interaction tested, visible focus maintained, responsive minmax grids and wrapping nav avoid deliberate document overflow. Reduced motion disables smooth scrolling and animation. This is targeted design and actual browser verification, not an accessibility certification.
